@@ -63,6 +63,9 @@ Na comparação dos métodos, observou-se que:
 - `visitas_medicas.csv`: conjunto de dados utilizado no estudo.
 - `relatorio_modelo_zip.pdf`: relatório completo, contendo fundamentação teórica, derivações matemáticas, implementações, resultados e conclusões.
 
-## Autoria
+## Autores
 
-Trabalho acadêmico desenvolvido em grupo na disciplina ME524 – Computação Aplicada à Estatística, do Instituto de Matemática, Estatística e Computação Científica (IMECC), Universidade Estadual de Campinas (UNICAMP), em 2026.
+- Nicole de Barros Silva
+- Gustavo Coimbra de Souza Teixeira
+- Amanda Rehder Cedro
+- Pedro Galhardo Barbosa
