@@ -59,9 +59,9 @@ Na comparação dos métodos, observou-se que:
 
 ## Arquivos do projeto
 
-- `analise_modelo_zip.Rmd`: código e desenvolvimento computacional da análise.
-- `visitas_medicas.csv`: conjunto de dados utilizado no estudo.
-- `relatorio_modelo_zip.pdf`: relatório completo, contendo fundamentação teórica, derivações matemáticas, implementações, resultados e conclusões.
+- [`analise_modelo_zip.Rmd`](analise_modelo_zip.Rmd): código e desenvolvimento computacional da análise.
+- [`visitas_medicas.csv`](visitas_medicas.csv): conjunto de dados utilizado no estudo.
+- [`relatorio_modelo_zip.pdf`](relatorio_modelo_zip.pdf): relatório completo, contendo fundamentação teórica, derivações matemáticas, implementações, resultados e conclusões.
 
 ## Autores
 
